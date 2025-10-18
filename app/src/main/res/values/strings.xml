@@ -1,0 +1,147 @@
+<resources>
+    <string name="app_name">MindBoost</string>
+    <string name="widget_description">Wellness tracking widget showing habit progress and water intake</string>
+    <string name="onboarding1">Skip</string>
+    <string name="onboarding2">Next</string>
+
+    <string name="onboard1">Track Your Habits</string>
+    <string name="onboard2">Monitor Your Water</string>
+    <string name="onboard3">Stay Hydrated</string>
+    <string name="onboard4.1">Welcome to MindBoost</string>
+    <string name="onboard4.2">Get Started</string>
+    <string name="onboard4.3">Sign In</string>
+
+    <string name="sin1">WelcomeBack</string>
+    <string name="sin2">Sign in to continue your wellness journey</string>
+    <string name="sin3">Forgot Password?</string>
+    <string name="sin4">Sign In</string>
+    <string name="sin5">Or continue with</string>
+    <string name="sin6">Don\'t have an account? Sign Up</string>
+
+    <string name="sup1">Create Account</string>
+    <string name="sup2">Join thousands of users on their wellness journey</string>
+    <string name="sup3">I agree to terms and conditions</string>
+    <string name="sup4">Create Account</string>
+    <string name="sup5">Or sign up with</string>
+    <string name="sup6">Already have an account? Sign In</string>
+
+    <string name="Habbit1"> Daily Habits</string>
+    <string name="Habbit2">Track your daily habits and build better routines</string>
+    <string name="Habbit3">Today\'s Progress</string>
+    <string name="Habbit4"> Daily Habits</string>
+
+    <string name="Mood1">Mood Journal</string>
+    <string name="Mood2">Track your emotions and mood patterns</string>
+    <string name="Mood3">Log Mood</string>
+    <string name="Mood4">List</string>
+    <string name="Mood5">Calender</string>
+    <string name="Mood6">Mood Statistics</string>
+    <string name="Mood7">Recent Moods</string>
+    <string name="Mood8">No moods logged yet</string>
+
+    <string name="Water1">Water Intake 💧</string>
+    <string name="Water2">Stay hydrated throughout the day</string>
+    <string name="Water3">Water Progress</string>
+    <string name="Water4">Add Glass</string>
+    <string name="Water5">Reset</string>
+    <string name="Water6">Goal: 8</string>
+    <string name="Water7">Remaining: 8</string>
+    <string name="Water8">Add glass</string>
+    <string name="Water9">Reset</string>
+    <string name="Water10">Hydration Tips</string>
+    <string name="Water11">• Drink a glass when you wake up\n• Have water with every meal\n• Keep a water bottle nearby\n• Listen to your body's signals"</string>
+    <string name="Water12">Hydration Reminders</string>
+
+    <string name="Stats1">📊 Wellness Statistics</string>
+    <string name="Stats2">A quick look at your wellness journey</string>
+    <string name="Stats3">Your Wellness Score</string>
+    <string name="Stats4">Habits: 0</string>
+    <string name="Stats5">Mood: 0</string>
+    <string name="Stats6">Water: 0</string>
+    <string name="Stats7">Habits</string>
+    <string name="Stats8">Moods</string>
+    <string name="Stats9">Water</string>
+    <string name="Stats10">Achievements</string>
+    <string name="Stats11">• First habit added\n• First mood logged\n• First glass of water\n• Keep going strong!"</string>
+
+    <string name="Settings1">⚙️ Settings</string>
+    <string name="Settings2">Manage your app preferences</string>
+    <string name="Settings3">👤 Personal Settings</string>
+    <string name="Settings4">Your Name</string>
+    <string name="Settings5">Daily Water Goal</string>
+    <string name="Settings6">🔔 App Settings</string>
+    <string name="Settings">Notifications</string>
+    <string name="Settings7">Receive reminders and updates</string>
+    <string name="Settings8">Home Screen Widget</string>
+    <string name="Settings9">Show progress on home screen</string>
+    <string name="Settings10">Analytics</string>
+    <string name="Settings11">Track usage and improvements</string>
+    <string name="Settings12">💾 Data Management</string>
+    <string name="Settings13">📤 Export Data</string>
+    <string name="Settings14">📥 Import Data</string>
+    <string name="Settings15">🗑️ Clear All Data</string>
+    <string name="Settings16">📱 App Information</string>
+    <string name="Settings17">MindBoost Wellness App</string>
+    <string name="Settings18">Version 1.0.0</string>
+    <string name="Settings19">Track your daily habits, mood, and water intake to build a healthier lifestyle. Set goals, monitor progress, and celebrate your achievements!"</string>
+    <string name="Settings20">✨ Features</string>
+    <string name="Settings21">🎯 Habit Tracking</string>
+    <string name="Settings22">😊 Mood Journaling</string>
+    <string name="Settings23">💧 Water Intake Tracking</string>
+    <string name="Settings24">📊 Progress Statistics</string>
+
+    <string name="Profile1">Profile</string>
+    <string name="Profile2">Your profile and settings</string>
+    <string name="Profile3">Tap to change profile picture</string>
+    <string name="Profile4">John Doe</string>
+    <string name="Profile5">john.doe@example.com</string>
+    <string name="Profile6">Edit Profile</string>
+    <string name="Profile7">Your Progress</string>
+    <string name="Profile8">12</string>
+    <string name="Profile9">Habits</string>
+    <string name="Profile10">45</string>
+    <string name="Profile11">Moods</string>
+    <string name="Profile12">7</string>
+    <string name="Profile13">Day Streak</string>
+    <string name="Profile14">Notifications</string>
+    <string name="Profile15">Privacy Settings</string>
+    <string name="Profile16">Help and Support</string>
+    <string name="Profile17">Sign Out</string>
+    <string name="Profile18">Delete Account</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</resources>
